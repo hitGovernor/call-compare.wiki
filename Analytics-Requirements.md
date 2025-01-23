@@ -2,14 +2,14 @@ The following analytics events are tracked as part of the user experience. Data 
 
 ### Events
 
-| Event Name | Description | Custom Properties |
-| --- | --- | --- |
-| compare | Tracked for each row comparison completed as part of a single form submit | compare_count_total<br>compare_count_exact<br>compare_count_exists<br>compare_count_left-only<br>compare-count_right-only |
-| form-submit | Tracked on submit of the comparison form | form_name |
-| form-reset | Tracked when the "Reset Form" CTA is clicked | form_name |
-| download | Tracked if the "Download Results (csv)" option is checked on form submit | form_name |
-| legend-show | Tracked when a filter option is checked to either show a specific result type | legend_category |
-| legend-hide | Tracked when a filter option is checked to either hide a specific result type | legend_category |
+| Event Name | Description | Custom Properties | DL Status |
+| --- | --- | --- | --- |
+| compare | Tracked for each row comparison completed as part of a single form submit | compare_count_total<br>compare_count_exact<br>compare_count_exists<br>compare_count_left_only<br>compare_count_right_only | In Progress |
+| form-submit | Tracked on submit of the comparison form | form_name | In Progress |
+| form-reset | Tracked when the "Reset Form" CTA is clicked | form_name | In Progress |
+| download | Tracked if the "Download Results (csv)" option is checked on form submit | form_name | In Progress |
+| legend-show | Tracked when a filter option is checked to either show a specific result type | legend_category | In Progress |
+| legend-hide | Tracked when a filter option is checked to either hide a specific result type | legend_category | In Progress |
 
 ### Custom Properties
 
