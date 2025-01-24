@@ -10,6 +10,7 @@ The following analytics events are tracked as part of the user experience. Data 
 | download | Tracked if the "Download Results (csv)" option is checked on form submit | form_name | In Progress |
 | legend-show | Tracked when a filter option is checked to either show a specific result type | legend_category | In Progress |
 | legend-hide | Tracked when a filter option is checked to either hide a specific result type | legend_category | In Progress |
+| compare-samples | Tracked when a visitor clicks the option to compare the sample/placeholder URLs | form_name | In Progress |
 
 ### Custom Properties
 
